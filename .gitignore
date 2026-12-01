@@ -1,0 +1,10 @@
+# OS / エディタ
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp
+.vscode/
+
+# Google ドライブの一時ファイル
+~$*
+.~lock.*
